@@ -41,7 +41,9 @@ nav {
 #contact {
     background-color: #d0d0d0;
     padding: 1rem;
-   
+    width: 7rem;
+    text-align: center;
+    display: flex;
 }
 /* Place all id formatting here. */
 
@@ -52,7 +54,7 @@ nav {
     text-decoration: none;
     list-style: none;
     color: black;
-    padding: 0.5rem 1rem;
+    padding: 0.5rem;
     transition: background-color 0.3s ease;
 }
 /* Place all class formatting here. */
